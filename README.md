@@ -22,3 +22,8 @@
 
 ## GitHub Pages
 공개 승인 후 저장소의 Settings → Pages에서 Deploy from a branch, `main` 및 `/(root)`를 선택합니다. 이후 `main` 변경은 공개 페이지에 반영되므로 변경을 검토한 후 병합합니다. 게시 범위에 PDF 원본은 없고, 제한된 강의 원본 링크는 공개본에서 텍스트 안내로 표시합니다.
+
+## 공통 서체와 간격
+- 다섯 과목은 기존 스타일 뒤에 `<link rel="stylesheet" href="common.css">`를 불러옵니다. 새 노트나 교체할 파일에도 같은 태그를 넣으세요.
+- 본문 크기와 줄 간격은 common.css의 --reading-size, --reading-leading에서 바꿉니다. 기존 주차별 데이터 속성과 브라우저 저장 키를 유지하세요.
+- 오프라인에서 읽으려면 HTML, common.css와 fonts/를 함께 보관하세요. Pretendard Variable v1.3.9는 SIL OFL 1.1에 따라 배포합니다. [라이선스](fonts/LICENSE.txt) · [원본](https://github.com/orioncactus/pretendard/tree/v1.3.9)

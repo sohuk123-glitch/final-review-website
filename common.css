@@ -1,0 +1,29 @@
+/* Shared typography for the five review notes. Keep course layouts local. */
+@font-face {
+  font-family: Pretendard;
+  src: url("./fonts/PretendardVariable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 45 920;
+  font-display: swap;
+}
+:root {
+  --reading-font: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --reading-size: 17px;
+  --reading-leading: 1.8;
+}
+@media (max-width: 700px) {
+  :root { --reading-size: 16px; }
+}
+body, button, input, select, textarea { font-family: var(--reading-font); }
+body { font-size: var(--reading-size); line-height: var(--reading-leading); }
+body, button, textarea { word-break: keep-all; overflow-wrap: anywhere; }
+main, article, section, aside, header, nav, .term > *, .flow > * { min-width: 0; }
+:is(article,main) :is(section,details) :is(p:not(.small,.meta,.hint,.note,.muted),dd,li,td,.answer,.sentence,.step) {
+  font-size: var(--reading-size);
+  line-height: var(--reading-leading);
+}
+:is(article,main) :is(h2,h3,h4,dt,summary) { line-height: 1.45; }
+textarea { font-size: 16px; line-height: 1.65; }
+@media print {
+  :root { --reading-size: 11pt; --reading-leading: 1.5; }
+}
